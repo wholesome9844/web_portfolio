@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="index.css">
+	<title>My Portfolio</title>
+</head>
+
+<nav class="nav-bar">
+	<a class="logo" href="index.html">Hani'sPortfolio</a>
+	<button
+		class="menu-toggle"
+		type="button"
+		aria-label="Open navigation menu"
+		aria-expanded="false">
+		<span></span>
+		<span></span>
+		<span></span> 
+	☰</button>
+
+
+	<div class="nav-links">
+		<a href="#home">Home</a>
+		<a href="#about">About</a>
+		<a href="#services">Services</a>
+		<a href="#contact">Contact</a>
+	</div>
+</nav>
+
+<body>
+<section id="home">
+	<h2>Hi, I'm Hani.</h2>
+	<h3>I build modern, responsive websites for businesses.</h3>
+    <div class="hero-buttons">
+		<a href="#viewmywork">
+        <button class="view-my-work">View My Work</button>
+		</a>
+		<a href="#contact">
+	    <button class="contact-me">Contact Me</button>
+        </a>
+    </div>
+</section>
+
+	<div class="project-card">
+		<div class="slideshow">
+			<button class="prev">&#10094;</button>
+    
+			<img class="gallery-image" src="images/home page.png.png" alt="Website project screenshot">
+        
+			<button class="next">&#10095;</button>
+		</div>
+
+		<div class="gallery-dots">
+			<span class="dot active"></span>
+			<span class="dot"></span>
+			<span class="dot"></span>
+			<span class="dot"></span>
+		</div>
+
+	</div>	
+<section id="viewmywork">
+	<div class="project-card">
+		<h2>Advertising Website</h2>
+		<p>HTML ○ CSS ○ JavaScript</p>
+		<div class="slideshow">
+			<button class="prev">&#10094;</button>
+			<img class="gallery-image" src="images/home page.png.png" alt="Website project screenshot">
+			<button class="next">&#10095;</button>
+        </div>
+			<div class="gallery-dots">
+			    <span class="dot active"></span>
+				<span class="dot"></span>
+				<span class="dot"></span>
+				<span class="dot"></span>
+		    </div>
+	</div>
+</section>
+	<div class="project-card">
+		<h2>Lawfirm Website</h2>
+		<p>WordPress ○ Elementor</p>
+		<div class="slideshow">
+			<button class="prev">&#10094;</button>
+    
+			<img class="gallery-image" src="images/lawfirnsite-home.png" alt="Website project screenshot">
+        
+			<button class="next">&#10095;</button>
+		</div>
+
+		<div class="gallery-dots">
+			<span class="dot active"></span>
+			<span class="dot"></span>
+			<span class="dot"></span>
+			<span class="dot"></span>
+			<span class="dot"></span>
+		</div>
+	</div>
+
+	<div class="project-card">
+		<h2>Advertising Website</h2>
+		<p>WordPress ○ Elementor</p>
+		<div class="slideshow">
+			<button class="prev">&#10094;</button>
+    
+			<img class="gallery-image" src="images/adsitewordpress.png" alt="Website project screenshot">
+        
+			<button class="next">&#10095;</button>
+		</div>
+
+		<div class="gallery-dots">
+			<span class="dot active"></span>
+			<span class="dot"></span>
+		</div>
+	</div>
+
+<section id="about" class="about-section">
+	<div class="container">
+		<h2 class="section-title">About Me</h2>
+		<div class="about-content">
+
+			<div class="about-icon">
+				<i class="fas fa-user"></i>
+			</div>
+		    <p class="about-text">I'm a student and web developer focused on building professional websites for businesses while
+			    continuously improving my skills and the quality of my work. </p>
+		    <p class="about-subtext">I enjoy turning ideas into modern, fast and 
+				responsive websites that help clients grow online.</p>
+		</div>	
+	</div>
+</section>
+<section id="services">
+	    <div class="service-list">
+		<h2>My Services</h2>
+		    <ul>
+			    <li>Landing Pages</li>   
+			    <li>Website redesigns</li>
+			    <li>Mobile optimization</li>
+		        <li>Basic front-end interactions</li>
+			    <li>WordPress/Elementor sites</li>
+		    </ul>
+        </div>	
+</section>	
+
+<section id="contact">
+	<section class="contact-section">
+		<h2>Contact Me</h2>
+
+		<p>Have a project in mind? Send me a message and lets talk about how can I help bring
+			your website idea to life.
+		</p>
+
+		<form class="contact-form">
+            <label for="name">Name</label>
+			<input type="text" id="name" required>
+
+			<label for="email">Email</label>
+			<input type="email" id="email" required>
+
+			<label for="message">Message</label>
+			<textarea id="message" rows="6" required></textarea>
+
+			<button type="submit">Send Message</button>
+
+		</form>
+	</section>
+</section>	
+	<script src="index.js"></script>
+</body>
+</html>
