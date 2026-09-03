@@ -411,6 +411,16 @@ section {
 	#home h3 {
 		font-size: 1.2rem;
 	}
+	
+	/* FollowUp Buttons */
+	.contact-me {
+		font-size: medium;
+	}
+
+	.view-my-work {
+		font-size: medium;
+	}
+
 
 	/* Galleries */
 	.project-card {
@@ -531,6 +541,7 @@ section {
 		display: flex;
 		align-items: center;
 		justify-content: center;
+		
 	}
 
 	.nav-links {
