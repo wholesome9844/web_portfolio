@@ -545,15 +545,17 @@ section {
 	}
 
 	.why-container {
-		margin-right: 35px;
         flex-direction: column;
-        align-items: center;
 		
     }
 
     .why-card {
         width: 90%;
         max-width: 350px;
+		align-items: center;
+		justify-content: center;
+		text-align: center;
+		padding: 20px 5px;
     }
 
 	/* Contact */
